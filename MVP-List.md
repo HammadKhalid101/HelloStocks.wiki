@@ -18,7 +18,7 @@ HelloStocks, a Robinhood clone, is a stock trading application that allows users
 * Logged in users can search assets and new stocks
 * Logged in users will have the ability to view/manage their watchlist
 * Logged in users can trade stocks
-* Logged in users will have the ability to view their buying power (0,000 virtual money will be provided to each user)
+* Logged in users will have the ability to view their buying power ($10,000 virtual money will be provided to each user)
 * Logged in users can read news articles to stay up to date with the market
 
 ### 4. Asset/Stock Detail
