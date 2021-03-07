@@ -16,4 +16,4 @@ HelloStocks, a Robinhood clone, is a stock trading application that allows users
 
 ### 6. Search Users
 
-# 7. Production README
+### 7. Production README
