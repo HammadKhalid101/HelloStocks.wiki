@@ -8,7 +8,7 @@
 
 * [MVP List](https://github.com/HammadKhalid101/HelloStocks/wiki/MVP-List)
 
-* [Database Schema](https://github.com/HammadKhalid101/HelloStocks/wiki/Database-Schema)
+* [Schema](https://github.com/HammadKhalid101/HelloStocks/wiki/Schema)
 
 * [Simple State](https://github.com/HammadKhalid101/HelloStocks/wiki/Simple-State)
 
