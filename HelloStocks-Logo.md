@@ -1,1 +1,0 @@
-![HelloStocks Logo](https://imgur.com/a/JVxZdtC)
