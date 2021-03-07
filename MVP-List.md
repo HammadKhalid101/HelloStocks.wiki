@@ -1,6 +1,6 @@
 # MVP (Minimum Viable Product) List
 
-HelloStocks, a Robinhood clone, is a stock trading application that allows users to simulate trades, create a watchlist, and manage their portfolio in real-time.
+HelloStocks, a Robinhood clone, is a stock/cryptocurrency trading platform that allows users to simulate trades, create a watchlist, and manage their portfolio in real-time.
 
 ***
 
@@ -14,12 +14,12 @@ HelloStocks, a Robinhood clone, is a stock trading application that allows users
 * Users will have access to all features after logging in successfully (dashboard/portfolio/assets/stocks/watchlist/search/trade)
 
 ### 3. Dashboard & Portfolio
-* Logged in users will have access to their portfolios so they can view/manage it
-* Logged in users can search assets and new stocks
-* Logged in users will have the ability to view/manage their watchlist
-* Logged in users can trade stocks
-* Logged in users will have the ability to view their buying power ($10,000 virtual money will be provided to each user)
-* Logged in users can read news articles to stay up to date with the market
+* Logged in users will have access to their private dashboard where they can view/manage their entire portfolio
+* Users will have the ability to view/manage their watchlist
+* Users can search assets/stocks/cryptocurrency
+* The ability to trade stocks/cryptocurrency will be provided
+* Account Balance and Buying Power will be displayed ($10,000 virtual money will be provided to each user to start off with)
+* To stay up to date with the market, users will have access to the news/articles
 
 ### 4. Asset/Stock Detail
 
