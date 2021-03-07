@@ -13,3 +13,5 @@ Welcome to the HelloStocks wiki!
 * [Frontend Routes and Components](https://github.com/HammadKhalid101/HelloStocks/wiki/Frontend-Routes-and-Components)
 
 * [Backend Routes](https://github.com/HammadKhalid101/HelloStocks/wiki/Backend-Routes)
+
+[ [HelloStocksLogo/HelloStockLogoGreen.png] ]
