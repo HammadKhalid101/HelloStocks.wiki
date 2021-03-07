@@ -7,7 +7,7 @@ HelloStocks, a Robinhood clone, is a stock/cryptocurrency trading platform that 
 ### 1. Hosting on Heroku
 
 ### 2. New account creation, login, and guest/demo login
-* Users have the ability to sign up, sign in, and log out
+* Users have the ability to sign up, sign in, and logout
 * Users will receive relevant errors if sign up or login fails due to invalid credentials
 * Users will have limited features without logging in (cannot access dashboard/portfolio/assets/stocks/watchlist/search/trade)
 * Users can use a demo login to experience HelloStocks
@@ -22,9 +22,20 @@ HelloStocks, a Robinhood clone, is a stock/cryptocurrency trading platform that 
 * To stay up to date with the market, users will have access to the news/articles
 
 ### 4. Asset/Stock Detail
+* Assets/Stocks will have their own individual pages for details
+* Logged-in users will have the ability to execute orders
+* Users will see the Current price and Historical-Price Graph(with the percentage change in price)
+* Users will also have details such as Company/Crypto ticker symbols, small description, HQ, Company size, etc
 
 ### 5. Watchlist
+* Logged in users can add stocks/crypto to their watchlist
+* Users will see the stock/crypto ticker symbol, the number of shares/quantity of coins owned, current price, 
+* Users can filter their watchlist by total return, today's return, equity, current price, and last price
+* Logged in users can add a stock/crypto to their watchlist from the stock/crypto's details page (by clicking a button)
 
 ### 6. Asset/Stock Search
+* Users will be given a search bar at the top of the dashboard to find stocks/crypto
+* Logged in users can search for stocks and cryptocurrency by the stock/crypto ticker symbol or stock/crypto name
+* From the list of results, users click the stock/crypto to visit the details page
 
 ### 7. Production README
