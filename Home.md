@@ -1,5 +1,7 @@
 Welcome to the HelloStocks wiki!
 
+![alt text](https://github.com/HammadKhalid101/HelloStocks/blob/main/app/assets/images/HelloStockLogoGreen.png "HelloStocks Logo")
+
 # HelloStocks Design Documents
 
 [HelloStocks Live](https://github.com/HammadKhalid101/HelloStocks/wiki)
