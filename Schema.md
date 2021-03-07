@@ -8,7 +8,7 @@
 |`first_name`|string|not null|
 |`last_name`|string|not null|
 |`username`|string|not null, indexed, unique|
-|`email`|string`|not null, indexed, unique|
+|`email`|string|not null, indexed, unique|
 |`password_digest`|string|not null|
 |`session_token`|string|not null, indexed, unique|
 |`buying_power`|integer|not null|
@@ -32,8 +32,8 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* index on name, unique: true
-* index on tikr, unique: true
+* index on `name, unique: true`
+* index on `tikr, unique: true`
 
 
 ***
@@ -42,14 +42,14 @@
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
-|`user_id`|string|not null|
-|`stock_crpto_id`|string|not null|
+|`user_id`|integer|not null|
+|`stock_crpto_id`|integer|not null|
 |`quantity`|integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* user_id references users
-* stock_crypto_id references stock_crypto
+* `user_id` references `users`
+* `stock_crypto_id` references `stock_crypto`
 
 ***
 ## watchlist
@@ -58,11 +58,11 @@
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`title`|string|not null|
-|`user_id`|string|not null|
+|`user_id`|integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* user_id references users
+* `user_id` references `users`
 
 ***
 ## watchlist_joins
@@ -75,7 +75,7 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* watchlist_id references watchlist
-* stock_crypto_id references stock_crpto
+* `watchlist_id` references `watchlist`
+* `stock_crypto_id` references `stock_crpto`
 
 ***
