@@ -2,12 +2,14 @@ Welcome to the HelloStocks wiki!
 
 # HelloStocks Design Documents
 
-[MVP List](https://github.com/HammadKhalid101/HelloStocks/wiki/MVP-List)
+[HelloStocks Live](https://github.com/HammadKhalid101/HelloStocks/wiki)
 
-[Database Schema](https://github.com/HammadKhalid101/HelloStocks/wiki/Database-Schema)
+* [MVP List](https://github.com/HammadKhalid101/HelloStocks/wiki/MVP-List)
 
-[Simple State](https://github.com/HammadKhalid101/HelloStocks/wiki/Simple-State)
+* [Database Schema](https://github.com/HammadKhalid101/HelloStocks/wiki/Database-Schema)
 
-[Frontend Routes and Components](https://github.com/HammadKhalid101/HelloStocks/wiki/Frontend-Routes-and-Components)
+* [Simple State](https://github.com/HammadKhalid101/HelloStocks/wiki/Simple-State)
 
-[Backend Routes](https://github.com/HammadKhalid101/HelloStocks/wiki/Backend-Routes)
+* [Frontend Routes and Components](https://github.com/HammadKhalid101/HelloStocks/wiki/Frontend-Routes-and-Components)
+
+* [Backend Routes](https://github.com/HammadKhalid101/HelloStocks/wiki/Backend-Routes)
