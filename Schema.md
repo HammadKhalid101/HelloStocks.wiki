@@ -44,7 +44,7 @@
 |`id`|integer|not null, primary key|
 |`user_id`|string|not null|
 |`stock_crpto_id`|string|not null|
-|`quantity`|string|not null, indexed, unique|
+|`quantity`|integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
