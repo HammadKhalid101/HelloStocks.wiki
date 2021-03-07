@@ -30,7 +30,6 @@ HelloStocks, a Robinhood clone, is a stock/cryptocurrency trading platform that 
 ### 5. Watchlist
 * Logged in users can add stocks/crypto to their watchlist
 * Users will see the stock/crypto ticker symbol, the number of shares/quantity of coins owned, current price, 
-* Users can filter their watchlist by total return, today's return, equity, current price, and last price
 * Logged in users can add a stock/crypto to their watchlist from the stock/crypto's details page (by clicking a button)
 
 ### 6. Asset/Stock Search
