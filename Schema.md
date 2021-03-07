@@ -20,61 +20,62 @@
 * index on session_token, unique: true
 
 ***
-## users
+## stocks_crpto
 
 |column name|data type|details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
-|first_name|string|not null|
-|last_name|string|not null|
-|username|string|not null, indexed, unique|
-|email|string|not null, indexed, unique|
-|password_digest|string|not null|
-|session_token|string|not null, indexed, unique|
-|buying_power|integer|not null|
+|name|string|not null|
+|tikr|string|not null|
+|last_price|decimal|not null|
+|percentage_change|decimal|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* index on name, unique: true
+* index on tikr, unique: true
+
 
 ***
-## users
+## portfolio
 
 |column name|data type|details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
-|first_name|string|not null|
-|last_name|string|not null|
-|username|string|not null, indexed, unique|
-|email|string|not null, indexed, unique|
-|password_digest|string|not null|
-|session_token|string|not null, indexed, unique|
-|buying_power|integer|not null|
+|user_id|string|not null|
+|stock_crpto_id|string|not null|
+|quantity|string|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* user_id references users
+* stock_crypto_id references stock_crypto
 
 ***
-## users
+## watchlist
 
 |column name|data type|details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
-|first_name|string|not null|
-|last_name|string|not null|
-|username|string|not null, indexed, unique|
-|email|string|not null, indexed, unique|
-|password_digest|string|not null|
-|session_token|string|not null, indexed, unique|
-|buying_power|integer|not null|
+|title|string|not null|
+|user_id|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* user_id references users
+
+***
+## watchlist_joins
+
+|column name|data type|details|
+|-----------|---------|-------|
+|id|integer|not null, primary key|
+|user_id|integer|not null|
+|stock_crypto_id|integer|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+* user_id references users
+* stock_crypto_id references stock_crpto
+
+***
