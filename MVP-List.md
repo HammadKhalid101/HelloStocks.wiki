@@ -1,9 +1,8 @@
 # MVP (Minimum Viable Product) List
 
+HelloStocks, a Robinhood clone, is a stock trading application that allows users to simulate trades, create a watchlist, and manage their portfolio in real-time.
+
 ***
-
-
-HelloStocks, a Robinhood clone, is a stock trading application that allows users to simulate trades, create a watchlist, and manage their portfolio.
 
 1. Hosting on Heroku
 
