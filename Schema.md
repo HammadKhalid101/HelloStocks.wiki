@@ -25,8 +25,8 @@
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
-|`name`|string|not null|
-|`tikr`|string|not null|
+|`name`|string|not null, indexed, unique|
+|`tikr`|string|not null, indexed, unique|
 |`last_price`|decimal|not null|
 |`percentage_change`|decimal|not null|
 |`created_at`|datetime|not null|
