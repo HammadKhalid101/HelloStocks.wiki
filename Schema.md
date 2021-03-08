@@ -37,7 +37,7 @@
 
 
 ***
-## portfolio
+## `portfolio`
 
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
@@ -52,7 +52,7 @@
 * `stock_crypto_id` references `stock_crypto`
 
 ***
-## watchlist
+## `watchlist`
 
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
@@ -65,7 +65,7 @@
 * `user_id` references `users`
 
 ***
-## watchlist_joins
+## `watchlist_joins`
 
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
