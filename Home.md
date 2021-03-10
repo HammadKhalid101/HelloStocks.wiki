@@ -10,7 +10,7 @@
 
 * [Schema](https://github.com/HammadKhalid101/HelloStocks/wiki/Schema)
 
-* [Simple State](https://github.com/HammadKhalid101/HelloStocks/wiki/Simple-State)
+* [Sample State](https://github.com/HammadKhalid101/HelloStocks/wiki/Sample-State)
 
 * [Frontend Routes and Components](https://github.com/HammadKhalid101/HelloStocks/wiki/Frontend-Routes-and-Components)
 
