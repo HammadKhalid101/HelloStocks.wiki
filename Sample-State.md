@@ -6,7 +6,7 @@
         id: 1,
         first_name: "John",
         last_name: "Doe",
-        username: "iamjohndoe"
+        username: "iamjohndoe",
         buying_power: 100000,
         portfolio_value: 200000,
         
@@ -15,7 +15,7 @@
         id: 2,
         first_name: "Jane",
         last_name: "Doe",
-        username: "iamjanedoe"
+        username: "iamjanedoe",
         buying_power: 200000,
         portfolio_value: 300000,
       }
@@ -65,7 +65,7 @@
     },
     errors: {
         login: "Invalid credentials/wrong username or password",
-        signup: ["Username is already taken", "Password is too short"]
+        signup: ["Username is already taken", "Password is too short"],
         trade: "You don’t have enough buying power to place this order.",
     },
     session: { currentUserId: 1 }
