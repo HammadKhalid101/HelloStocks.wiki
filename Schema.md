@@ -45,6 +45,7 @@
 |`user_id`|integer|not null|
 |`stock_crpto_id`|integer|not null|
 |`quantity`|integer|not null|
+|`portfolio_value`|integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
