@@ -1,1 +1,1 @@
-Simple State:
+Sample State:
