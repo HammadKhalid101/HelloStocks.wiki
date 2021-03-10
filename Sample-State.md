@@ -1,43 +1,73 @@
 ```javascript
 {
   entities: {
-    chirps: {
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        first_name: "John",
+        last_name: "Doe",
+        username: "iamjohndoe"
+        buying_power: 100000,
+        portfolio_value: 200000,
+        
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        first_name: "Jane",
+        last_name: "Doe",
+        username: "iamjanedoe"
+        buying_power: 200000,
+        portfolio_value: 300000,
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+    stocks_crypto: {
+      10: {
+        id: 10,
+        name: "Apple",
+        tikr: "AAPL",
+        last_price: 140.11,       
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      12: {
+        id: 12,
+        name: "Bitcoin",
+        tikr: "BTC",
+        last_price: 53570.39,   
+      },
+      34: {
+        id: 34,
+        name: "Tesla",
+        tikr: "TSLA",
+        last_price: 700.27,       
+      },
+     54: {
+        id: 54,
+        name: "Dogecoin",
+        tikr: "DOGE",
+        last_price: 0.055744,       
+      },
+    },
+    watchlist: {
+      1: {
+        id: 1,
+        user_id: 1,
+        title: "My Favorite Stocks",
+        stock_crypto_ids: [10, 12, 34, 54],    
+      },
+      2: {
+        id: 2,
+        user_id: 2,
+        title: "Stocks to buy",
+        stock_crypto_ids: [20, 34, 65, 80],    
       }
     },
-  },
-  ui: {
-    loading: true/false,
-    modal: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
-  },
-  session: { currentUserId: 25 }
+    ui: {
+        loading: true/false,
+    },
+    errors: {
+        login: "Invalid credentials/wrong username or password",
+        signup: ["Username is already taken", "Password is too short"]
+        trade: "You don’t have enough buying power to place this order.",
+    },
+    session: { currentUserId: 1 }
 }
 ```
