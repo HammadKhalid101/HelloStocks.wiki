@@ -10,7 +10,7 @@
 ### `portfolio`
 * `GET /api/portfolio` - returns the user's entire portfolio
 ### `stocks`
-* `GET /api/stocks/:id` - returns the stock information
+* `GET /api/stocks/:id` - returns the stock/crypto information
 ### `trades`
 * `POST /api/trades/:id` - buy or sell a stock/crypto
 ### `watchlist`
