@@ -1,1 +1,20 @@
-Frontend Routes and Components:
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/dashboard`
+  * `Searchbar`
+  * `MainGraph`
+  * `Sidebar`
+    * `Portfolio`
+    * `Watchlist`
+  * `News`
+    * `NewsItem`
+* `/stocks/:stockId`
+  * `StocksCrptoShow`
+    * `StockCryptoInfo`
+    * `Graph`
+    * `TradeForm`
+    * `AddToWatchList`
