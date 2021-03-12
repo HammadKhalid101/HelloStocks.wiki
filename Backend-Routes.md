@@ -14,6 +14,7 @@
 ### `trades`
 * `POST /api/trades/:id` - buy or sell a stock/crypto
 ### `watchlist`
-* `GET /api/watchlist` - returns the user's entire watchlist
-* `POST /api/watchlist/:id` - adds a stock/crypto to the user's watchlist
-* `DELETE /api/watchlist/:id` - deletes a Stock/Crypto from the user's watchlist
+* `POST /api/watchlist` - creats a watchlist for user
+* `GET /api/watchlist/:id` - returns the user's entire watchlist
+* `POST /api/watchlist/:id` - updates a user's watchlist (add/delete stocks or cryptos from watchlist)
+* `DELETE /api/watchlist/:id` - deletes a watchlist for user
