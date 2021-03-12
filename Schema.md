@@ -18,9 +18,11 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* `has_one :portfolio` association with `portfolios` table on `user_id`
+* `has_many :watchlists` association with `wacthlists` table on `user_id`
 
 ***
-## `stocks_crpto`
+## `stocks_crptos`
 
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
@@ -37,7 +39,7 @@
 
 
 ***
-## `portfolio`
+## `portfolios`
 
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
@@ -51,9 +53,10 @@
 
 * `user_id` references `users`
 * `stock_crypto_id` references `stock_crypto`
+* `belongs_to :user` association with `users` table on `user_id`
 
 ***
-## `watchlist`
+## `watchlists`
 
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
@@ -64,6 +67,7 @@
 |`updated_at`|datetime|not null|
 
 * `user_id` references `users`
+* `belongs_to :user` association with `users` table on `user_id`
 
 ***
 ## `watchlist_joins`
