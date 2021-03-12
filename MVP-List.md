@@ -19,7 +19,6 @@ HelloStocks, a Robinhood clone, is a stock/cryptocurrency trading platform that 
 * Users can search assets/stocks/cryptocurrency
 * The ability to trade stocks/cryptocurrency will be provided
 * Account Balance and Buying Power will be displayed ($10,000 virtual money will be provided to each user to start off with)
-* To stay up to date with the market, users will have access to the news/articles
 
 ### 4. Asset/Stock Detail (03/../2021 2 days)
 * Assets/Stocks will have their own individual pages for details
@@ -45,4 +44,7 @@ HelloStocks, a Robinhood clone, is a stock/cryptocurrency trading platform that 
 
 ### Bonus: Additional Funds 
 * Users will have a button to add more funds
+
+### Bonus: News/Articles
+* To stay up to date with the market, users will have access to the news/articles
 
