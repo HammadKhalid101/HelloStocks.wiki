@@ -8,7 +8,7 @@
 * `POST /api/session` - Log In
 * `DELETE /api/session` - Logout
 ### `portfolio`
-* `GET /api/portfolio` - returns the user's entire portfolio
+* `GET /api/users/:id` - returns the user's entire portfolio
 ### `stocks`
 * `GET /api/stocks/:id` - returns the stock/crypto information
 ### `trades`
