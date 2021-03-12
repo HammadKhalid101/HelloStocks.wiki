@@ -24,7 +24,6 @@ HelloStocks, a Robinhood clone, is a stock/cryptocurrency trading platform that 
 ### 4. Asset/Stock Detail (03/../2021 2 days)
 * Assets/Stocks will have their own individual pages for details
 * Logged-in users will have the ability to execute orders
-* Users will see the Current price and Historical-Price Graph(with the percentage change in price)
 * Users will also have details such as Company/Crypto ticker symbols, small description, HQ, Company size, etc
 
 ### 5. Watchlist (03/../2021 2 days)
@@ -38,3 +37,12 @@ HelloStocks, a Robinhood clone, is a stock/cryptocurrency trading platform that 
 * From the list of results, users click the stock/crypto to visit the details page
 
 ### 7. Production README
+
+***
+
+### Bonus: Graphs
+* Users will see the Current price and Historical-Price Graph(with the percentage change in price)
+
+### Bonus: Additional Funds 
+* Users will have a button to add more funds
+
