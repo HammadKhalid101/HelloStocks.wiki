@@ -9,7 +9,6 @@
         username: "iamjohndoe",
         buying_power: 100000,
         portfolio_value: 200000,
-        
       },
       2: {
         id: 2,
