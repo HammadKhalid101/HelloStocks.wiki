@@ -66,9 +66,9 @@
         welcomeModal: true/false,
     },
     errors: {
-        login: "Invalid credentials/wrong username or password",
+        login: ["Invalid credentials/wrong username or password"],
         signup: ["Username is already taken", "Password is too short"],
-        trade: "You don’t have enough buying power to place this order.",
+        trade: ["You don’t have enough buying power to place this order."],
     },
     session: { currentUserId: 1 }
 }
