@@ -61,9 +61,11 @@
     },
     ui: {
         loading: true/false,
-        accountDropdown: true/false,
-        seacrh: true/false,
-        welcomeModal: true/false,
+        modal: {
+            accountDropdown: true/false,
+            seacrh: true/false,
+            welcomeModal: true/false,
+        },
     },
     errors: {
         login: ["Invalid credentials/wrong username or password"],
