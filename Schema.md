@@ -68,6 +68,8 @@
 
 * `user_id` references `users`
 * `belongs_to :user` association with `users` table on `user_id`
+* `has_many :watchlists` on 'watchlist_id'
+* `has_many :stocks` through `watchlists`
 
 ***
 ## `watchlist_joins`
