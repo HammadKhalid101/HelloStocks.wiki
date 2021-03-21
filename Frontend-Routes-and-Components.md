@@ -12,7 +12,7 @@
     * `Watchlist`
   * `News`
     * `NewsItem`
-* `/stocks/:stockId`
+* `/stocks/tikr`
   * `StocksCrptoShow`
     * `StockCryptoInfo`
     * `Graph`
