@@ -19,11 +19,11 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 * `has_many :assets` association with `assets` table on `user_id`
-* `has_many :owned_stockcryptos` through `assets`
+* `has_many :owned_stocks` through `assets`
 * `has_many :watchlists` association with `wacthlists` table on `user_id`
 
 ***
-## `stockscrptos`
+## `stocks`
 
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
@@ -37,7 +37,7 @@
 
 * index on `name, unique: true`
 * index on `tikr, unique: true`
-* `has_many :assets` association with `assets` table on `asset_id`
+* `has_many :assets` association with `assets` table on `stock_id`
 * `has_many :owners` through `assets` source `owner`
 ***
 ## `assets`
@@ -46,16 +46,16 @@
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null|
-|`stockcrpto_id`|integer|not null|
+|`stock_id`|integer|not null|
 |`quantity`|integer|not null|
 |`avg_price`|integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 * `user_id` references `users`
-* `stockcrypto_id` references `stockcryptos`
+* `stock_id` references `stocks`
 * `belongs_to :owner` association with `users` table on `user_id`
-* `belongs_to :stockcryptos` association with `Stockcrypto` table on `stockcrypto_id`
+* `belongs_to :stocks` association with `stocks` table on `stock_id`
 
 ***
 ## `watchlists`
@@ -80,11 +80,11 @@
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`watchlist_id`|integer|not null|
-|`stock_crypto_id`|integer|not null|
+|`stock_id`|integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 * `watchlist_id` references `watchlist`
-* `stock_crypto_id` references `stock_crpto`
+* `stock_id` references `stocks`
 
 ***
