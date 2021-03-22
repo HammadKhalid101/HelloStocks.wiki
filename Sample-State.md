@@ -17,30 +17,34 @@
         buying_power: 200000,
       }
     },
-    stockcrypto: {
+    stocks: {
       10: {
         id: 10,
         name: "Apple",
         tikr: "AAPL",
-        last_price: 140.11,       
+        last_price: 140.11,
+        percent_change: 2.3,
       },
       12: {
         id: 12,
         name: "Bitcoin",
         tikr: "BTC",
-        last_price: 53570.39,   
+        last_price: 53570.39,
+        percent_change: 2.3,   
       },
       34: {
         id: 34,
         name: "Tesla",
         tikr: "TSLA",
-        last_price: 700.27,       
+        last_price: 700.27,
+        percent_change: 2.3,       
       },
      54: {
         id: 54,
         name: "Dogecoin",
         tikr: "DOGE",
-        last_price: 0.055744,       
+        last_price: 0.055744,
+        percent_change: 2.3,      
       },
     },
     watchlist: {
@@ -48,13 +52,13 @@
         id: 1,
         user_id: 1,
         title: "My Favorite Stocks",
-        stock_crypto_ids: [10, 12, 34, 54],    
+        stock_ids: [10, 12, 34, 54],    
       },
       2: {
         id: 2,
         user_id: 2,
         title: "Stocks to buy",
-        stock_crypto_ids: [20, 34, 65, 80],    
+        stock_ids: [20, 34, 65, 80],    
       }
     },
     ui: {
