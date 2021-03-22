@@ -8,7 +8,6 @@
         last_name: "Doe",
         username: "iamjohndoe",
         buying_power: 100000,
-        portfolio_value: 200000,
       },
       2: {
         id: 2,
@@ -16,10 +15,9 @@
         last_name: "Doe",
         username: "iamjanedoe",
         buying_power: 200000,
-        portfolio_value: 300000,
       }
     },
-    stocks_crypto: {
+    stockcrypto: {
       10: {
         id: 10,
         name: "Apple",
