@@ -7,8 +7,12 @@
 ### `session`
 * `POST /api/session` - Log In
 * `DELETE /api/session` - Logout
-### `portfolio`
-* `GET /api/users/:id/portfolio` - returns the user's entire portfolio
+### `assets`
+* `GET /api/users/:user_id/assets` - returns the user's entire assets (portfolio)
+* `POST /api/users/:user_id/assets` - adds a stock/crypto to user's assets (portfolio)
+* `GET /api/users/:user_id/assets/:id` - returns the specified stock/crypto from user's assets (portfolio)
+* `PATCH /api/users/:user_id/assets/:id` - updates the specified stock/crypto from user's assets (portfolio)
+* `DELETE /api/users/:user_id/assets/:id` - deletes the specified stock/crypto from user's assets (portfolio)
 ### `stocks`
 * `GET /api/stocks/:id` - returns the stock/crypto information
 ### `trades`
