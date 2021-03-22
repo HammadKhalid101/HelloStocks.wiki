@@ -18,11 +18,12 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* `has_one :portfolio` association with `portfolios` table on `user_id`
+* `has_many :assets` association with `assets` table on `user_id`
+* `has_many :owned_stockcryptos` through `assets`
 * `has_many :watchlists` association with `wacthlists` table on `user_id`
 
 ***
-## `stocks_crptos`
+## `stockscrptos`
 
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
@@ -36,24 +37,25 @@
 
 * index on `name, unique: true`
 * index on `tikr, unique: true`
-
-
+* `has_many :assets` association with `assets` table on `asset_id`
+* `has_many :owners` through `assets` source `owner`
 ***
-## `portfolios`
+## `assets`
 
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null|
-|`stock_crpto_id`|integer|not null|
+|`stockcrpto_id`|integer|not null|
 |`quantity`|integer|not null|
-|`portfolio_value`|integer|not null|
+|`avg_price`|integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 * `user_id` references `users`
-* `stock_crypto_id` references `stock_crypto`
-* `belongs_to :user` association with `users` table on `user_id`
+* `stockcrypto_id` references `stockcryptos`
+* `belongs_to :owner` association with `users` table on `user_id`
+* `belongs_to :stockcryptos` association with `Stockcrypto` table on `stockcrypto_id`
 
 ***
 ## `watchlists`
