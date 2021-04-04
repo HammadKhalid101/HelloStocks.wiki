@@ -2,10 +2,6 @@
 
 ![alt text](https://github.com/HammadKhalid101/HelloStocks/blob/main/app/assets/images/landing_page/hellostockslogo.png "HelloStocks Logo")
 
-![alt text](https://i.imgur.com/I0QVYAK.png)
-
-[Imgur](https://i.imgur.com/I0QVYAK.png)
-
 # HelloStocks Design Documents
 
 [HelloStocks Live](https://github.com/HammadKhalid101/HelloStocks/wiki)
