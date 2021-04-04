@@ -1,9 +1,5 @@
 # MVP (Minimum Viable Product) List
 
-HelloStocks, a Robinhood clone, is a stock/cryptocurrency trading platform that allows users to simulate trades, create a watchlist, and manage their portfolio in real-time.
-
-***
-
 ### 1. Hosting on Heroku (03/15/2021 1 day)
 
 ### 2. New account creation, login, and guest/demo login (03/../2021 2 days)
