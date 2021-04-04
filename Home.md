@@ -2,6 +2,8 @@
 
 ![alt text](https://github.com/HammadKhalid101/HelloStocks/blob/main/app/assets/images/landing_page/hellostockslogo.png "HelloStocks Logo")
 
+HelloStocks, a [Robinhood](https://robinhood.com/) clone, is a stock/cryptocurrency trading platform that allows users to simulate trades, create a watchlist, and manage their portfolio in real-time.
+
 # HelloStocks Design Documents
 
 [HelloStocks Live](https://github.com/HammadKhalid101/HelloStocks/wiki)
