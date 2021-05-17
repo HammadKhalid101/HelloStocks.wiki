@@ -6,7 +6,7 @@ HelloStocks, a [Robinhood](https://robinhood.com/) clone, is a stock/cryptocurre
 
 # HelloStocks Design Documents
 
-[HelloStocks Live](https://github.com/HammadKhalid101/HelloStocks/wiki)
+[HelloStocks Live](http://hellostocks.herokuapp.com/#/)
 
 * [MVP List](https://github.com/HammadKhalid101/HelloStocks/wiki/MVP-List)
 
